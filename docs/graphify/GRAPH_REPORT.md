@@ -1,43 +1,42 @@
-# Graph Report - ai-memory-chain  (2026-11-23)
+# Graph Report - ai-memory-chain  (2026-11-30)
 
 ## Corpus Check
-- 79 files · ~91,597 words
+- 80 files · ~91,660 words
 - Verdict: corpus is large enough that graph structure adds value.
-- Unclassified: 5 file(s) not represented in the graph (top: (none) 3, .jsonl 1, .css 1)
+- Unclassified: 4 file(s) not represented in the graph (top: (none) 3, .jsonl 1)
 
 ## Summary
-- 610 nodes · 958 edges · 33 communities (23 shown, 10 thin omitted)
+- 611 nodes · 960 edges · 32 communities (23 shown, 9 thin omitted)
 - Extraction: 99% EXTRACTED · 1% INFERRED · 0% AMBIGUOUS · INFERRED: 5 edges (avg confidence: 0.85)
 - Token cost: 0 input · 0 output
 
 ## Community Hubs (Navigation)
 - api.ts
-- app.ts
 - memory.ts
-- package.json
+- app.ts
 - backend/package.json
+- package.json
 - frontend/package.json
-- security.ts
+- audit-log.ts
 - polygon-edge
 - scripts
+- MemoryAgent
 - agent-sdk/package.json
 - compilerOptions
 - self-heal.sh
-- MemoryAgent
 - compilerOptions
 - compilerOptions
 - compilerOptions
 - genesis.ts
 - allowBuilds
-- watchdog.sh
 - discovery.sh
+- watchdog.sh
 - startup.sh
 - edge-entrypoint.sh
 - validator-join.sh
 - next.config.js
 - install-service.sh
 - shutdown.sh
-- validator-exit.sh
 - edge-entrypoint-node2.sh
 - edge-entrypoint-nonnat.sh
 
@@ -68,35 +67,35 @@
 ## Import Cycles
 - None detected.
 
-## Communities (33 total, 10 thin omitted)
+## Communities (32 total, 9 thin omitted)
 
 ### Community 0 - "api.ts"
 Cohesion: 0.06
 Nodes (62): Home(), BlockchainExplorer(), BlockchainExplorerProps, formatTime(), MEMORY_TYPES, ResultCard(), TabId, truncate() (+54 more)
 
-### Community 1 - "app.ts"
+### Community 1 - "memory.ts"
+Cohesion: 0.07
+Nodes (40): upload, deepSearchObject(), router, ABI, getContract(), getContractAddress(), getMemoryCount(), getMemoryOnChain() (+32 more)
+
+### Community 2 - "app.ts"
+Cohesion: 0.07
+Nodes (40): createApp(), getLanAddresses(), app, PORT, server, shutdown(), router, router (+32 more)
+
+### Community 3 - "backend/package.json"
 Cohesion: 0.06
-Nodes (49): express@^4.19.0, createApp(), getLanAddresses(), app, PORT, server, shutdown(), router (+41 more)
+Nodes (45): dependencies, better-sqlite3@^12.8.0, cors@^2.8.5, ethers@^6.11.0, express@^4.19.0, morgan@^1.10.0, multer@^2.1.1, devDependencies (+37 more)
 
-### Community 2 - "memory.ts"
-Cohesion: 0.08
-Nodes (39): upload, deepSearchObject(), router, ABI, getContract(), getContractAddress(), getMemoryCount(), getMemoryOnChain() (+31 more)
-
-### Community 3 - "package.json"
+### Community 4 - "package.json"
 Cohesion: 0.06
 Nodes (40): config, dependencies, ethers@^6.11.0, description, devDependencies, concurrently@^8.2.0, eslint@^8.57.0, hardhat@^2.22.0 (+32 more)
-
-### Community 4 - "backend/package.json"
-Cohesion: 0.07
-Nodes (41): dependencies, better-sqlite3@^12.8.0, cors@^2.8.5, ethers@^6.11.0, morgan@^1.10.0, multer@^2.1.1, devDependencies, ts-node-dev@^2.0.0 (+33 more)
 
 ### Community 5 - "frontend/package.json"
 Cohesion: 0.07
 Nodes (30): dependencies, next@^14.2.0, react@^18.3.0, react-dom@^18.3.0, devDependencies, autoprefixer@^10.4.0, postcss@^8.4.0, tailwindcss@^3.4.0 (+22 more)
 
-### Community 6 - "security.ts"
-Cohesion: 0.09
-Nodes (19): supertest@^7.2.2, computeSHA256(), ALL_PATTERNS, ENCODING_PATTERNS, formatThreatReport(), INJECTION_PATTERNS, MAX_FIELD_LENGTHS, PatternRule (+11 more)
+### Community 6 - "audit-log.ts"
+Cohesion: 0.13
+Nodes (22): AuditEntry, AuditQuery, AuditStats, getAuditStats(), getDB(), logScan(), queryAuditLog(), rowToEntry() (+14 more)
 
 ### Community 7 - "polygon-edge"
 Cohesion: 0.10
@@ -106,21 +105,21 @@ Nodes (22): interval, retries, test, timeout, container_name, environment, healt
 Cohesion: 0.09
 Nodes (23): scripts, build, compile, deploy, dev, dev:backend, dev:frontend, format (+15 more)
 
-### Community 9 - "agent-sdk/package.json"
+### Community 9 - "MemoryAgent"
+Cohesion: 0.13
+Nodes (5): AgentSDKOptions, MemoryAgent, RecordMemoryInput, RecordMemoryResult, router
+
+### Community 10 - "agent-sdk/package.json"
 Cohesion: 0.12
 Nodes (19): devDependencies, ts-node@^10.9.0, @types/node@^20.11.0, typescript@^5.4.0, vitest@^4.1.0, ts-node, @types/node, typescript (+11 more)
 
-### Community 10 - "compilerOptions"
+### Community 11 - "compilerOptions"
 Cohesion: 0.11
 Nodes (18): compilerOptions, allowJs, esModuleInterop, incremental, isolatedModules, jsx, lib, module (+10 more)
 
-### Community 11 - "self-heal.sh"
+### Community 12 - "self-heal.sh"
 Cohesion: 0.29
 Nodes (18): cleanup(), log(), now_epoch(), rotate_log(), run_tasks(), self-heal.sh script, should_run(), show_status() (+10 more)
-
-### Community 12 - "MemoryAgent"
-Cohesion: 0.18
-Nodes (4): AgentSDKOptions, MemoryAgent, RecordMemoryInput, RecordMemoryResult
 
 ### Community 13 - "compilerOptions"
 Cohesion: 0.12
@@ -142,13 +141,13 @@ Nodes (5): DATA_DIR, GENESIS_PATH, main(), NODE_DIR, run()
 Cohesion: 0.15
 Nodes (12): allowBuilds, 1, 2, 5, 6, a, c, e (+4 more)
 
-### Community 19 - "watchdog.sh"
+### Community 19 - "discovery.sh"
+Cohesion: 0.29
+Nodes (11): advertise_loop(), discover_once(), get_bootnode_multiaddr(), get_broadcast_addr(), get_lan_ip(), log(), discovery.sh script, show_status() (+3 more)
+
+### Community 20 - "watchdog.sh"
 Cohesion: 0.32
 Nodes (12): cleanup(), clear_strike(), get_strike(), init_strikes(), is_project_process(), log(), prune_dead_strikes(), rotate_log() (+4 more)
-
-### Community 20 - "discovery.sh"
-Cohesion: 0.42
-Nodes (9): advertise_loop(), discover_once(), get_bootnode_multiaddr(), get_broadcast_addr(), get_lan_ip(), log(), discovery.sh script, show_status() (+1 more)
 
 ### Community 21 - "startup.sh"
 Cohesion: 0.39
@@ -164,8 +163,8 @@ Nodes (3): get_lan_ip(), log(), validator-join.sh script
 
 ## Knowledge Gaps
 - **3 isolated node(s):** `PATH`, `CONTRACT_ADDRESS`, `DEPLOYER_PRIVATE_KEY`
-  These have ≤1 connection - possible missing edges. (Counts symbols only; 239 node(s) total have ≤1 connection when file, concept and rationale nodes are included.)
-- **10 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
+  These have ≤1 connection - possible missing edges. (Counts symbols only; 240 node(s) total have ≤1 connection when file, concept and rationale nodes are included.)
+- **9 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
 
 ## Suggested Questions
 _Questions this graph is uniquely positioned to answer:_
@@ -175,12 +174,12 @@ _Questions this graph is uniquely positioned to answer:_
 - **What connects `PATH`, `CONTRACT_ADDRESS`, `DEPLOYER_PRIVATE_KEY` to the rest of the system?**
   _3 weakly-connected nodes found - possible missing edges._
 - **Should `api.ts` be split into smaller, more focused modules?**
-  _Cohesion score 0.056140350877192984 - nodes in this community are weakly interconnected._
+  _Cohesion score 0.05502392344497608 - nodes in this community are weakly interconnected._
 - **Why does `scripts` connect `scripts` to `package.json`?**
   _High betweenness centrality (0.032) - this node is a cross-community bridge._
-- **Should `app.ts` be split into smaller, more focused modules?**
-  _Cohesion score 0.061343204653622425 - nodes in this community are weakly interconnected._
-- **Why does `express` connect `app.ts` to `memory.ts`, `backend/package.json`?**
-  _High betweenness centrality (0.031) - this node is a cross-community bridge._
 - **Should `memory.ts` be split into smaller, more focused modules?**
-  _Cohesion score 0.08081632653061224 - nodes in this community are weakly interconnected._
+  _Cohesion score 0.07337526205450734 - nodes in this community are weakly interconnected._
+- **Why does `express` connect `backend/package.json` to `MemoryAgent`, `app.ts`, `audit-log.ts`, `memory.ts`?**
+  _High betweenness centrality (0.031) - this node is a cross-community bridge._
+- **Should `app.ts` be split into smaller, more focused modules?**
+  _Cohesion score 0.07142857142857142 - nodes in this community are weakly interconnected._
