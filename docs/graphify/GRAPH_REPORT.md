@@ -1,4 +1,4 @@
-# Graph Report - ai-memory-chain  (2026-12-14)
+# Graph Report - ai-memory-chain  (2026-12-21)
 
 ## Corpus Check
 - 80 files · ~92,010 words
@@ -179,7 +179,7 @@ _Questions this graph is uniquely positioned to answer:_
   _High betweenness centrality (0.032) - this node is a cross-community bridge._
 - **Should `memory.ts` be split into smaller, more focused modules?**
   _Cohesion score 0.07337526205450734 - nodes in this community are weakly interconnected._
-- **Why does `express` connect `backend/package.json` to `MemoryAgent`, `app.ts`, `audit-log.ts`, `memory.ts`?**
+- **Why does `express` connect `backend/package.json` to `memory.ts`, `app.ts`, `audit-log.ts`, `MemoryAgent`?**
   _High betweenness centrality (0.031) - this node is a cross-community bridge._
 - **Should `app.ts` be split into smaller, more focused modules?**
   _Cohesion score 0.07142857142857142 - nodes in this community are weakly interconnected._
